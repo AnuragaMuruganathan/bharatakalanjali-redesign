@@ -1,0 +1,13 @@
+{
+  "site": "bharatakalanjali",
+  "industry": "dance-school",
+  "style": { "primary": "#60 Typography-First", "supporting": ["#21 Vintage / Retro"], "layout": ["#65 Immersive Full-Screen", "#27 Bento Grid"], "interaction": ["#59 Kinetic Typography", "#71 Micro-interaction-Driven UI"] },
+  "fonts": ["Galada"],
+  "palette": ["#C96230", "#B8782A", "#2A2A2A", "#EEF0EF"],
+  "hero": "full-bleed crossfade of night auditorium, stage dancer and sepia guru painting; giant slanted Galada wordmark bottom-left with letter-by-letter rise",
+  "sections": ["crossfade hero", "split text + B&W studio photo with mudra-mandala emblem", "founders bento: two portraits + stage duo band + charcoal story panel", "approach bento: five discipline tiles around one dancer photo", "natyam level ladder board + program tiles", "faculty name grid with hover detail", "productions title list + twin vertical photo marquee", "4px archival photo mosaic with heading tile", "happenings bento with festival banner and poster", "contact: building photo, details, map", "single-band charcoal footer"],
+  "motifs": ["mudra-hand mandala emblem from the original slide"],
+  "components": ["HeroCrossfade", "KineticWordmark", "LevelLadder", "PhotoMarquee", "ArchiveMosaic"],
+  "header": "sticky light-grey bar, outlined logo left, Galada menu right, terracotta admissions button",
+  "footer": "single charcoal band: emblem, menu, socials, copyright"
+}

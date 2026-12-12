@@ -1,0 +1,414 @@
+{
+ "manifest": {
+  "hero-auditorium": {
+   "w": 1920,
+   "h": 1125,
+   "kb": 66
+  },
+  "hero-auditorium-sm": {
+   "w": 960,
+   "h": 562,
+   "kb": 24
+  },
+  "hero-dancer": {
+   "w": 1920,
+   "h": 1280,
+   "kb": 82
+  },
+  "hero-dancer-sm": {
+   "w": 960,
+   "h": 640,
+   "kb": 26
+  },
+  "hero-painting": {
+   "w": 1920,
+   "h": 960,
+   "kb": 203
+  },
+  "hero-painting-sm": {
+   "w": 960,
+   "h": 480,
+   "kb": 35
+  },
+  "emblem": {
+   "w": 599,
+   "h": 749,
+   "kb": 99
+  },
+  "studio-class": {
+   "w": 1400,
+   "h": 935,
+   "kb": 116
+  },
+  "vp-dhananjayan": {
+   "w": 400,
+   "h": 426,
+   "kb": 10
+  },
+  "shanta-dhananjayan": {
+   "w": 400,
+   "h": 426,
+   "kb": 23
+  },
+  "dhananjayans-stage": {
+   "w": 1193,
+   "h": 432,
+   "kb": 28
+  },
+  "natya-ensemble": {
+   "w": 940,
+   "h": 788,
+   "kb": 57
+  },
+  "natya-space": {
+   "w": 940,
+   "h": 788,
+   "kb": 40
+  },
+  "sangeetham-class": {
+   "w": 940,
+   "h": 788,
+   "kb": 45
+  },
+  "space-night": {
+   "w": 940,
+   "h": 788,
+   "kb": 42
+  },
+  "guru-sishya": {
+   "w": 1193,
+   "h": 432,
+   "kb": 37
+  },
+  "dancer-autumn": {
+   "w": 893,
+   "h": 432,
+   "kb": 27
+  },
+  "jharna-banner": {
+   "w": 1600,
+   "h": 800,
+   "kb": 115
+  },
+  "kalasangam-poster": {
+   "w": 900,
+   "h": 1269,
+   "kb": 93
+  },
+  "ic-poster": {
+   "w": 720,
+   "h": 720,
+   "kb": 41
+  },
+  "gallery-01": {
+   "w": 379,
+   "h": 256,
+   "kb": 12
+  },
+  "gallery-02": {
+   "w": 379,
+   "h": 256,
+   "kb": 17
+  },
+  "gallery-03": {
+   "w": 379,
+   "h": 256,
+   "kb": 21
+  },
+  "gallery-04": {
+   "w": 379,
+   "h": 256,
+   "kb": 13
+  },
+  "gallery-05": {
+   "w": 379,
+   "h": 256,
+   "kb": 12
+  },
+  "gallery-06": {
+   "w": 379,
+   "h": 256,
+   "kb": 9
+  },
+  "gallery-07": {
+   "w": 379,
+   "h": 256,
+   "kb": 12
+  },
+  "gallery-08": {
+   "w": 379,
+   "h": 256,
+   "kb": 11
+  },
+  "gallery-09": {
+   "w": 379,
+   "h": 256,
+   "kb": 19
+  },
+  "gallery-10": {
+   "w": 379,
+   "h": 256,
+   "kb": 11
+  },
+  "gallery-11": {
+   "w": 379,
+   "h": 256,
+   "kb": 5
+  },
+  "gallery-12": {
+   "w": 379,
+   "h": 256,
+   "kb": 8
+  },
+  "gallery-13": {
+   "w": 500,
+   "h": 500,
+   "kb": 27
+  },
+  "gallery-14": {
+   "w": 379,
+   "h": 256,
+   "kb": 7
+  },
+  "gallery-15": {
+   "w": 379,
+   "h": 256,
+   "kb": 7
+  },
+  "gallery-16": {
+   "w": 379,
+   "h": 256,
+   "kb": 22
+  },
+  "gallery-17": {
+   "w": 379,
+   "h": 256,
+   "kb": 10
+  },
+  "gallery-18": {
+   "w": 500,
+   "h": 500,
+   "kb": 21
+  },
+  "production-01": {
+   "w": 379,
+   "h": 256,
+   "kb": 16
+  },
+  "production-02": {
+   "w": 379,
+   "h": 256,
+   "kb": 12
+  },
+  "production-03": {
+   "w": 379,
+   "h": 256,
+   "kb": 8
+  },
+  "production-04": {
+   "w": 379,
+   "h": 256,
+   "kb": 14
+  },
+  "production-05": {
+   "w": 379,
+   "h": 256,
+   "kb": 8
+  },
+  "production-06": {
+   "w": 379,
+   "h": 256,
+   "kb": 9
+  },
+  "production-07": {
+   "w": 379,
+   "h": 256,
+   "kb": 12
+  },
+  "production-08": {
+   "w": 379,
+   "h": 256,
+   "kb": 5
+  },
+  "production-09": {
+   "w": 379,
+   "h": 256,
+   "kb": 10
+  },
+  "production-10": {
+   "w": 379,
+   "h": 256,
+   "kb": 13
+  },
+  "production-11": {
+   "w": 379,
+   "h": 256,
+   "kb": 21
+  },
+  "production-12": {
+   "w": 379,
+   "h": 256,
+   "kb": 7
+  },
+  "production-13": {
+   "w": 379,
+   "h": 256,
+   "kb": 9
+  },
+  "production-14": {
+   "w": 379,
+   "h": 256,
+   "kb": 10
+  },
+  "production-15": {
+   "w": 379,
+   "h": 256,
+   "kb": 10
+  },
+  "production-16": {
+   "w": 379,
+   "h": 256,
+   "kb": 11
+  },
+  "production-17": {
+   "w": 379,
+   "h": 256,
+   "kb": 4
+  },
+  "production-18": {
+   "w": 379,
+   "h": 256,
+   "kb": 8
+  },
+  "production-19": {
+   "w": 379,
+   "h": 256,
+   "kb": 9
+  },
+  "production-20": {
+   "w": 379,
+   "h": 256,
+   "kb": 15
+  },
+  "production-21": {
+   "w": 379,
+   "h": 256,
+   "kb": 15
+  },
+  "production-22": {
+   "w": 379,
+   "h": 256,
+   "kb": 18
+  },
+  "production-23": {
+   "w": 379,
+   "h": 256,
+   "kb": 12
+  },
+  "production-24": {
+   "w": 379,
+   "h": 256,
+   "kb": 9
+  }
+ },
+ "gallery": [
+  {
+   "name": "gallery-01",
+   "alt": "The Dhananjayans"
+  },
+  {
+   "name": "gallery-02",
+   "alt": "The Dhananjayans with dancers"
+  },
+  {
+   "name": "gallery-03",
+   "alt": "Shanta Dhananjayan in abhinaya"
+  },
+  {
+   "name": "gallery-04",
+   "alt": "Kalakshetra connections"
+  },
+  {
+   "name": "gallery-05",
+   "alt": "The duo, exquisite expressions"
+  },
+  {
+   "name": "gallery-06",
+   "alt": "Jyothirgamaya"
+  },
+  {
+   "name": "gallery-07",
+   "alt": "Ensemble on stage"
+  },
+  {
+   "name": "gallery-08",
+   "alt": "The school and classes"
+  },
+  {
+   "name": "gallery-09",
+   "alt": "Yogaville, Virginia"
+  },
+  {
+   "name": "gallery-10",
+   "alt": "Students in performance"
+  },
+  {
+   "name": "gallery-11",
+   "alt": "V.P. Dhananjayan in abhinaya"
+  },
+  {
+   "name": "gallery-12",
+   "alt": "Technical perfection"
+  },
+  {
+   "name": "gallery-13",
+   "alt": "Class in the studio"
+  },
+  {
+   "name": "gallery-14",
+   "alt": "A dance drama scene"
+  },
+  {
+   "name": "gallery-15",
+   "alt": "Tribute to Lalgudi"
+  },
+  {
+   "name": "gallery-16",
+   "alt": "Festival performance"
+  },
+  {
+   "name": "gallery-17",
+   "alt": "Farewell programme"
+  },
+  {
+   "name": "gallery-18",
+   "alt": "Rehearsal at the school"
+  }
+ ],
+ "productions": [
+  "production-01",
+  "production-02",
+  "production-03",
+  "production-04",
+  "production-05",
+  "production-06",
+  "production-07",
+  "production-08",
+  "production-09",
+  "production-10",
+  "production-11",
+  "production-12",
+  "production-13",
+  "production-14",
+  "production-15",
+  "production-16",
+  "production-17",
+  "production-18",
+  "production-19",
+  "production-20",
+  "production-21",
+  "production-22",
+  "production-23",
+  "production-24"
+ ]
+}

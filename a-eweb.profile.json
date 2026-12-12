@@ -1,0 +1,71 @@
+{
+  "site": "bharatakalanjali",
+  "originalUrl": "https://bharatakalanjali.in/",
+  "originalDomain": "bharatakalanjali.in",
+  "siteType": "single-page",
+  "industry": "dance-school",
+  "autoDeploy": false,
+  "homePageLocked": false,
+  "fonts": {
+    "logoFont": "Galada (closest Google match to the outlined logo wordmark)",
+    "allowed": [
+      "Galada"
+    ],
+    "maxFamilies": 1
+  },
+  "colours": {
+    "brand": [
+      "#C96230",
+      "#B8782A"
+    ],
+    "maxBrandColours": 2
+  },
+  "header": {
+    "behaviour": "sticky",
+    "navMinPx": 16
+  },
+  "layout": {
+    "maxSideMarginPx": 64,
+    "maxSectionPaddingPx": 96,
+    "maxFooterVh": 0.4,
+    "footerFitsWithLastSection": true,
+    "sectionsFitOneScreen": "single-page",
+    "exemptSelectors": []
+  },
+  "content": {
+    "copy": "short",
+    "allowEyebrows": false,
+    "allowNumberLabels": false
+  },
+  "motion": {
+    "scrollAnimations": "rich",
+    "allowPinnedSections": false,
+    "allowCursorEffects": false,
+    "heroVideoControls": false
+  },
+  "images": {
+    "allowGeneratedImages": false
+  },
+  "design": {
+    "primary": "#60 Typography-First",
+    "supporting": [
+      "#21 Vintage / Retro"
+    ],
+    "layout": [
+      "#65 Immersive Full-Screen",
+      "#27 Bento Grid"
+    ],
+    "interaction": [
+      "#59 Kinetic Typography",
+      "#71 Micro-interaction-Driven UI"
+    ]
+  },
+  "notes": [
+    "User (round 4, supersedes the earlier 'no gaps over 5px' rule for sections): leave breathing space between sections. Each section after the hero opens with a paper band (--sec-space: clamp(24px, 4vh, 48px) desktop, clamp(16px, 4vw, 28px) stacked), the last one also closes with one before the footer. Gaps inside a section's grid stay 4px.",
+    "User: golden flash effect (emblem gold) on hero title, section headings, photos and button hover; keep it bright and visible.",
+    "User: no play/pause buttons, no slide numbers or counters on any moving images.",
+    "next.config images.unoptimized = true; images pre-sized WebP in public/media.",
+    "Round 6 (user): glassmorphism. Fixed warm light field (terra, gold, slate, maroon orbs) behind the page; text tiles are frosted panels (.light/.paper light glass, .dark smoked glass, .terra-bg terracotta glass) with 12-20px radius, sections inset 8-16px, footer is a glass panel. Photos stay sharp with glass caption pills. Accent text is deepened inside glass; every text item measured >= WCAG against the worst pixel behind it. Keep glass when making later changes.",
+    "Round 7 (user): glass more transparent (light glass 0.2, smoked 0.66, terracotta 0.7) and minimal copy: headings, names, key facts and actions only; no section leads, bios or descriptive paragraphs. Keep the site visual-first; do not add copy back unless asked."
+  ]
+}
